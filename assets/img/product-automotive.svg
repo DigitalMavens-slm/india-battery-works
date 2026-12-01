@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" fill="none">
+  <ellipse cx="110" cy="146" rx="82" ry="10" fill="#0a1d38" opacity=".09"/>
+  <rect x="30" y="56" width="160" height="82" rx="10" fill="#122b4d"/>
+  <rect x="38" y="64" width="144" height="66" rx="6" fill="#1d3d66"/>
+  <rect x="54" y="40" width="26" height="18" rx="3" fill="#ffb020"/><rect x="140" y="40" width="26" height="18" rx="3" fill="#ffb020"/>
+  <text x="110" y="94" font-family="Arial" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle" letter-spacing="1">AUTO</text>
+  <text x="110" y="112" font-family="Arial" font-size="10" fill="#bfd6f2" text-anchor="middle" letter-spacing="1">BATTERY</text>
+  <path d="M74 122h72" stroke="#ffb020" stroke-width="4" stroke-linecap="round"/>
+</svg>

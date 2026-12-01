@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" fill="none">
+  <ellipse cx="110" cy="148" rx="74" ry="9" fill="#0a1d38" opacity=".09"/>
+  <rect x="44" y="50" width="132" height="90" rx="10" fill="#0a1d38"/>
+  <rect x="52" y="58" width="116" height="74" rx="6" fill="#1565d8"/>
+  <path d="M116 68 96 100h14l-5 22 24-36h-15l6-18z" fill="#ffb020"/>
+  <text x="95" y="120" font-family="Arial" font-size="9" fill="#cfe2ff">CHARGER</text>
+  <path d="M66 50V36h16v14M138 50V36h16v14" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+</svg>

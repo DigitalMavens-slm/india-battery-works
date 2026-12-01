@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf2fd"/><stop offset="1" stop-color="#d7e6fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="460" rx="18" fill="url(#wall)"/>
+  <rect y="330" width="600" height="130" fill="#c9d9ee"/>
+  <!-- back signage -->
+  <rect x="180" y="42" width="240" height="54" rx="9" fill="#0a1d38"/>
+  <text x="300" y="77" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" letter-spacing="0.5">INDIA BATTERY WORKS</text>
+  <rect x="272" y="88" width="56" height="4" rx="2" fill="#ffb020"/>
+  <!-- shelves -->
+  <g>
+    <rect x="46" y="140" width="508" height="12" rx="4" fill="#9db9dc"/>
+    <rect x="46" y="238" width="508" height="12" rx="4" fill="#9db9dc"/>
+    <g fill="#1565d8">
+      <rect x="70" y="92" width="44" height="48" rx="4"/><rect x="126" y="92" width="44" height="48" rx="4"/>
+      <rect x="238" y="92" width="44" height="48" rx="4"/><rect x="294" y="92" width="44" height="48" rx="4"/>
+      <rect x="352" y="92" width="44" height="48" rx="4"/><rect x="470" y="92" width="44" height="48" rx="4"/>
+    </g>
+    <g fill="#0a1d38">
+      <rect x="70" y="190" width="44" height="48" rx="4"/><rect x="182" y="190" width="44" height="48" rx="4"/>
+      <rect x="294" y="190" width="44" height="48" rx="4"/><rect x="352" y="190" width="44" height="48" rx="4"/>
+      <rect x="470" y="190" width="44" height="48" rx="4"/>
+    </g>
+    <g fill="#ffb020">
+      <rect x="126" y="190" width="44" height="48" rx="4"/><rect x="238" y="190" width="44" height="48" rx="4"/>
+      <rect x="410" y="190" width="44" height="48" rx="4"/>
+    </g>
+    <g stroke="#fff" stroke-width="3" opacity=".6">
+      <path d="M82 100v32M138 100v32M250 100v32M306 100v32M364 100v32M482 100v32"/>
+    </g>
+  </g>
+  <!-- counter -->
+  <rect x="120" y="300" width="360" height="24" rx="6" fill="#0a1d38"/>
+  <rect x="140" y="324" width="320" height="86" fill="#12386b"/>
+  <rect x="236" y="344" width="128" height="44" rx="6" fill="#ffb020"/>
+  <text x="300" y="372" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0a1d38" text-anchor="middle">SINCE 1999</text>
+  <!-- floor shadow -->
+  <ellipse cx="300" cy="420" rx="190" ry="16" fill="#8aa8cc" opacity=".5"/>
+</svg>
