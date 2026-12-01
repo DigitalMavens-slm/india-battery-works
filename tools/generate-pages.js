@@ -59,7 +59,7 @@ const aboutBody = pageHero('About Us', 'A legacy of trust, power and progress si
     <section class="section">
       <div class="container split">
         <div class="split-visual reveal">
-          <img src="assets/img/power-range.jpg" alt="Rows of inverter batteries in a battery bank">
+          <img src="assets/img/power-range.jpg" alt="Photo placeholder — add a battery range image">
           <div class="split-badge"><strong>1948</strong><span>Since</span></div>
         </div>
         <div class="split-content reveal">
@@ -116,19 +116,19 @@ const aboutBody = pageHero('About Us', 'A legacy of trust, power and progress si
 /* [category, image, name, brand, description, badge, image alt text] */
 const products = [
   ['inverter', 'gallery/exide-inverter-range.jpg', 'Inverter Battery', 'Exide', 'Exide Invatubular tall tubular battery with high cyclic life for homes and small offices.', 'Best Seller', 'Assorted inverter batteries arranged on a workbench'],
-  ['inverter', 'products/luminous-inverter-battery.webp', 'Inverter Battery', 'Luminous', 'Luminous Inverlast tubular battery delivering reliable backup during outages.', '', 'Battery being tested with pliers in a workshop'],
+  ['inverter', 'products/luminous-inverter-battery.jpg', 'Inverter Battery', 'Luminous', 'Luminous Inverlast tubular battery delivering reliable backup during outages.', '', 'Battery being tested with pliers in a workshop'],
   ['inverter', 'products/amaron-inverter-battery.jpg', 'Inverter Battery', 'Amaron', 'Factory-charged short tubular battery with excellent recovery and long life.', '', 'Rows of lead-acid batteries with red and blue terminals'],
   ['automotive', 'products/exide-car-battery.jpg', 'Car Battery', 'Exide', 'High cranking power and long life for passenger cars and SUVs.', 'Popular', 'Car battery with jumper cables connected'],
   ['automotive', 'products/amaron-car-battery.jpg', 'Car Battery', 'Amaron', 'Amaron automotive battery range with dependable starting power.', '', 'Close-up of a car battery'],
   ['automotive', 'products/powerzone-commercial-battery.jpg', 'Commercial Battery', 'Powerzone', 'Heavy-duty battery built for commercial vehicles and generators.', '', 'Automotive battery with cables attached'],
   ['ebike', 'products/amptek-ebike-battery.jpg', 'E-Bike Battery Pack', 'Amptek', 'High-density lithium pack with smart BMS and fast charging.', 'New', 'Electric bike being charged'],
   ['ebike', 'products/ipower-ebike-battery.jpg', 'E-Bike Battery Pack', 'Ipower', 'Long-range lithium battery pack for electric scooters and bicycles.', '', 'Electric scooter parked outdoors'],
-  ['solar-battery', 'products/eastman-solar-battery.webp', 'Solar Battery', 'Eastman', 'Low-maintenance tubular battery ideal for home solar systems.', 'Best Seller', 'Wall-mounted solar power and energy storage system'],
-  ['solar-battery', 'products/eastman-solar-combo.webp', 'Solar Battery Combo', 'Eastman', 'LithTec battery and inverter combo designed for daily solar cycles.', '', 'Power inverter beside a generator'],
-  ['solar-panel', 'products/waaree-solar-panel.webp', 'Monocrystalline Panel', 'Waaree', 'High-efficiency Waaree module with excellent low-light performance.', 'Popular', 'Solar panels seen in black and white'],
-  ['solar-panel', 'gallery/waaree-solar.webp', 'Solar Panel Installation', 'Waaree', 'Durable, weather-resistant panels for residential rooftops.', '', 'Solar panels installed on a tiled residential roof'],
+  ['solar-battery', 'products/eastman-solar-battery.jpg', 'Solar Battery', 'Eastman', 'Low-maintenance tubular battery ideal for home solar systems.', 'Best Seller', 'Wall-mounted solar power and energy storage system'],
+  ['solar-battery', 'products/eastman-solar-combo.jpg', 'Solar Battery Combo', 'Eastman', 'LithTec battery and inverter combo designed for daily solar cycles.', '', 'Power inverter beside a generator'],
+  ['solar-panel', 'products/waaree-solar-panel.jpg', 'Monocrystalline Panel', 'Waaree', 'High-efficiency Waaree module with excellent low-light performance.', 'Popular', 'Solar panels seen in black and white'],
+  ['solar-panel', 'gallery/waaree-solar.jpg', 'Solar Panel Installation', 'Waaree', 'Durable, weather-resistant panels for residential rooftops.', '', 'Solar panels installed on a tiled residential roof'],
   ['inverter-machine', 'products/microtek-home-inverter.jpg', 'Home Inverter', 'Microtek', 'Pure sine wave inverter with voltage regulation and smart display.', '', 'Wall-mounted power inverters beside a generator'],
-  ['inverter-machine', 'products/eastman-solar-inverter.webp', 'Solar Inverter', 'Eastman', 'MPPT-based solar inverter for maximum energy harvest.', 'New', 'House with solar panels on the roof'],
+  ['inverter-machine', 'products/eastman-solar-inverter.jpg', 'Solar Inverter', 'Eastman', 'MPPT-based solar inverter for maximum energy harvest.', 'New', 'House with solar panels on the roof'],
   ['ups', 'products/microtek-online-ups.jpg', 'Online UPS', 'Microtek', 'Double-conversion protection for servers and sensitive electronics.', '', 'Server racks in a data centre'],
   ['ups', 'products/microtek-line-interactive-ups.jpg', 'Line-Interactive UPS', 'Microtek', 'Compact backup for desktops, routers and point-of-sale systems.', '', 'White power adapters and electronic devices'],
   ['charger', 'products/battery-charger.jpg', 'Battery Charger', 'India Battery Works', 'Automatic smart charger with multi-stage charging and safety cut-off.', '', 'White charging adapters and electronic devices'],
@@ -141,7 +141,7 @@ products.forEach((p, i) => {
     ? `<span id="${p[0]}"></span>` : '';
   productCards += `
           <div class="product-card reveal" data-category="${p[0]}">${anchor}
-            <div class="product-thumb"><img src="assets/img/${p[1]}" alt="${p[6] || p[2]}" loading="lazy"><span class="product-tag" ${p[5] ? '' : 'style="display:none"'}>${p[5]}</span></div>
+            <div class="product-thumb"><img src="assets/img/${p[1]}" alt="Photo placeholder — add ${p[2]} image" loading="lazy"><span class="product-tag" ${p[5] ? '' : 'style="display:none"'}>${p[5]}</span></div>
             <div class="product-body">
               <div class="product-brand">${p[3]}</div>
               <h3>${p[2]}</h3>
@@ -258,7 +258,7 @@ const brandsBody = pageHero('Brands We Deal With', 'We are authorised dealers an
           </ul>
           <a href="products.html" class="btn btn-primary">Browse Products ${icon.arrow}</a>
         </div>
-        <div class="split-visual reveal"><img src="assets/img/brand-authorised.jpg" alt="Technician working on an electrical installation"></div>
+        <div class="split-visual reveal"><img src="assets/img/brand-authorised.jpg" alt="Photo placeholder — add an authorised service image"></div>
       </div>
     </section>
 ` + cta;
@@ -268,18 +268,18 @@ const shots = [
   ['gallery/exide-inverter-range.jpg','Assorted inverter batteries on a workbench'],
   ['gallery/exide-automotive.jpg','Car battery with jumper cables connected'],
   ['gallery/powerzone-battery.jpg','Rows of lead-acid batteries with red and blue terminals'],
-  ['gallery/luminous-battery.webp','Battery terminals being tested with pliers'],
+  ['gallery/luminous-battery.jpg','Battery terminals being tested with pliers'],
   ['gallery/amaron-battery.jpg','Close-up of a car battery'],
   ['gallery/ipower-battery.jpg','Electric bike being charged'],
   ['gallery/amptek-ebike.jpg','Electric scooter parked outdoors'],
-  ['gallery/waaree-solar.webp','Solar panels installed on a tiled roof'],
-  ['gallery/eastman-inverter.webp','Wall-mounted power inverters and generator'],
-  ['gallery/eastman-battery.webp','Wall-mounted solar energy storage system'],
+  ['gallery/waaree-solar.jpg','Solar panels installed on a tiled roof'],
+  ['gallery/eastman-inverter.jpg','Wall-mounted power inverters and generator'],
+  ['gallery/eastman-battery.jpg','Wall-mounted solar energy storage system'],
   ['gallery/microtek-ups.jpg','Server racks protected by UPS systems'],
-  ['gallery/eastman-combo.webp','Residential home with rooftop solar panels'],
+  ['gallery/eastman-combo.jpg','Residential home with rooftop solar panels'],
   ['gallery/battery-charger.jpg','Charging adapters and electronic devices'],
   ['gallery/microtek-battery-banner.jpg','A collection of batteries ready for installation'],
-  ['gallery/eastman-hero.webp','Solar panels under a blue sky'],
+  ['gallery/eastman-hero.jpg','Solar panels under a blue sky'],
   ['gallery/solar-rooftop-2.jpg','Solar panels fitted to a residential roof'],
   ['gallery/solar-farm.jpg','Large solar farm in an open field'],
   ['gallery/solar-aerial.jpg','Aerial view of rows of solar panels'],
@@ -290,7 +290,7 @@ const shots = [
   ['gallery/solar-installer.jpg','Technician installing a solar power system']
 ];
 let galleryItems = '';
-shots.forEach(s => { galleryItems += `\n          <button class="gallery-item reveal" aria-label="View ${s[1]}"><img src="assets/img/${s[0]}" alt="${s[1]}" loading="lazy"></button>`; });
+shots.forEach(s => { galleryItems += `\n          <button class="gallery-item reveal" aria-label="View photo placeholder"><img src="assets/img/${s[0]}" alt="Photo placeholder — add gallery image" loading="lazy"></button>`; });
 
 const galleryBody = pageHero('Gallery', 'A closer look at the batteries, inverters, solar systems and power backup equipment we work with every day.') + `
 
