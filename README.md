@@ -25,7 +25,7 @@ A responsive multi-page website for **India Battery Works**, a battery and power
 
 ## Files
 
-- `assets/css/style.css` — design system (Exide Red + White: primary red `#EC1C24` sampled from the Exide logo, deep red `#A50E16`, light Exide-red highlight `#F79BA0`, white surfaces), Sora display headings / Plus Jakarta Sans body with high-contrast on-red text colours, responsive breakpoints at 1100/992/768/560px
+- `assets/css/style.css` — design system (Exide Red + White: primary red `#EC1C24` sampled from the Exide logo, deep red `#A50E16`, light Exide-red highlight `#F79BA0`, white surfaces), Barlow Condensed display headings / IBM Plex Sans body / IBM Plex Mono numerals with high-contrast on-red text colours, responsive breakpoints at 1100/992/768/560px
 - `assets/js/main.js` — mobile nav, scroll reveal, counters, product filters, accordion, lightbox, form validation
 - `assets/img/` — brand logos plus representative Unsplash photos stored locally (no external image dependencies). See `assets/img/SOURCES.md` for the full source mapping and licensing note. Original SVG illustrations remain as fallbacks.
 - `tools/generate-pages.js` — regenerates the 6 inner pages from `index.html`'s shared header/footer
