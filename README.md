@@ -4,21 +4,21 @@ A clean, responsive multi-page website for **India Battery Works**, a battery an
 
 ## Design
 
-- **Direction:** clean corporate — white and off-white surfaces, generous whitespace, near-black text, Exide red used sparingly as an accent.
+- **Direction:** clean corporate — white and off-white surfaces, compact spacing, near-black text, Exide red used sparingly as an accent.
 - **Typeface:** DM Sans (Google Fonts) with system fallbacks.
 - **Palette:** red `#e01a22`, deep red `#b5121a`, ink `#1f1f1f`, muted `#666666`, light surface `#f7f7f7`.
 - **Layout:** restrained borders, simple cards, minimal shadows, clear typographic hierarchy.
-- **Breakpoints:** 1220px (mobile navigation), 1100px, 700px, 480px.
+- **Breakpoints:** 1220px (mobile navigation), 1100px, 960px, 900px, 700px, 560px, 480px.
 
 ## Pages
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home — hero, trust strip, stats, product categories, about preview, why choose us, brands, service areas, CTA |
-| `about.html` | Story, values, milestones |
+| `index.html` | Home — hero, trust strip, product categories, brands, CTA |
+| `about.html` | Story and values |
 | `products.html` | Filterable product catalogue |
-| `services.html` | Services and service process |
-| `brands.html` | Brands dealt with and why authorised matters |
+| `services.html` | Sales, installation and support services |
+| `brands.html` | Brands dealt with |
 | `gallery.html` | Photo gallery with lightbox |
 | `contact.html` | Contact details, map and WhatsApp enquiry form |
 
@@ -29,12 +29,12 @@ A clean, responsive multi-page website for **India Battery Works**, a battery an
 - **Phone / WhatsApp:** +91 95007 21007
 - **Email:** info@apexpowerhouse.com *(placeholder — replace with real email)*
 - **Established:** 1948 — founded by Mr. A. Mohamed Sheriff; exclusive Exide battery partner for Salem district; next generation: Mohammed Arshat and Mohammed Talha
-- **Service areas:** Salem, Shevapet, Fairlands, Ammapet, Hasthampatti, Suramangalam, Kondalampatti, Seelanaickenpatti, Omalur, Attur, Mettur, Sankagiri
+- **Service area:** Salem and nearby areas in Tamil Nadu
 
 ## Files
 
 - `assets/css/style.css` — design system and responsive styles.
-- `assets/js/main.js` — mobile nav, scroll reveal, counters, product filters, lightbox, form validation and WhatsApp handoff.
+- `assets/js/main.js` — mobile nav, scroll reveal, product filters, lightbox, form validation and WhatsApp handoff.
 - `assets/img/` — brand logos and red photo placeholders. See `assets/img/PLACEHOLDERS.md` for every photo slot.
 - `tools/generate-pages.js` — regenerates the 6 inner pages from `index.html`'s shared header/footer.
 - `tools/generate-placeholders.ps1` — regenerates the red photo placeholders.

@@ -108,37 +108,6 @@ const aboutBody = pageHero('About Us', 'A Salem power solutions business built o
         </div>
       </div>
     </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Milestones</p>
-          <h2 class="section-title">A legacy that keeps growing.</h2>
-        </div>
-        <div class="process-grid">
-          <div class="process-step reveal">
-            <div class="process-num">1948</div>
-            <h3>Founded in Salem</h3>
-            <p>Mr. A. Mohamed Sheriff starts India Battery Works, serving local customers with quality batteries.</p>
-          </div>
-          <div class="process-step reveal">
-            <div class="process-num">1990s</div>
-            <h3>Growing with the city</h3>
-            <p>The business expands its range and becomes a trusted name for power backup in Salem.</p>
-          </div>
-          <div class="process-step reveal">
-            <div class="process-num">2000s</div>
-            <h3>Complete power solutions</h3>
-            <p>Inverters, UPS systems, automotive and solar products are added to serve every power need.</p>
-          </div>
-          <div class="process-step reveal">
-            <div class="process-num">Today</div>
-            <h3>Next generation</h3>
-            <p>Mohammed Arshat and Mohammed Talha carry the legacy forward with modern products and the same values.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 ` + cta;
 /* ---------------- PRODUCTS ---------------- */
 const products = [
@@ -225,21 +194,6 @@ const productsBody = pageHero('Products', 'Batteries, inverters, UPS systems and
         </div>
       </div>
     </section>
-
-    <section class="section bg-light">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Not sure what to buy?</p>
-          <h2 class="section-title">We’ll help you choose.</h2>
-          <p class="section-sub">Share your requirement — home backup, vehicle, shop, office or solar — and we’ll recommend the right capacity and brand.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card reveal"><div class="card-icon">${icons.check}</div><h3>Right sizing</h3><p>We match battery and inverter capacity to your actual load and backup needs.</p></div>
-          <div class="card reveal"><div class="card-icon">${icons.check}</div><h3>Genuine brands</h3><p>Authorised products with manufacturer warranty and proper billing.</p></div>
-          <div class="card reveal"><div class="card-icon">${icons.check}</div><h3>Installation support</h3><p>Delivery, installation and after-sales help available across Salem.</p></div>
-        </div>
-      </div>
-    </section>
 ` + cta;
 /* ---------------- SERVICES ---------------- */
 const servicesBody = pageHero('Services', 'Sales, installation and support — practical help before and after you buy.') + `
@@ -286,21 +240,6 @@ const servicesBody = pageHero('Services', 'Sales, installation and support — p
         </div>
       </div>
     </section>
-
-    <section class="section bg-light">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">How it works</p>
-          <h2 class="section-title">A simple, clear process.</h2>
-        </div>
-        <div class="process-grid">
-          <div class="process-step reveal"><div class="process-num">1</div><h3>Enquire</h3><p>Call, WhatsApp or visit us with your requirement.</p></div>
-          <div class="process-step reveal"><div class="process-num">2</div><h3>Get the right recommendation</h3><p>We suggest the right product based on your need and budget.</p></div>
-          <div class="process-step reveal"><div class="process-num">3</div><h3>Delivery &amp; installation</h3><p>We deliver and install with proper setup and safety checks.</p></div>
-          <div class="process-step reveal"><div class="process-num">4</div><h3>After-sales support</h3><p>We’re available for service, maintenance and warranty help.</p></div>
-        </div>
-      </div>
-    </section>
 ` + cta;
 
 /* ---------------- BRANDS ---------------- */
@@ -337,25 +276,6 @@ const brandsBody = pageHero('Brands', 'We deal with trusted battery, inverter, U
         </div>
       </div>
     </section>
-
-    <section class="section bg-light">
-      <div class="container split">
-        <div class="split-content reveal">
-          <p class="eyebrow">Why authorised matters</p>
-          <h2 class="section-title">Genuine products. Real support.</h2>
-          <p>Buying from an authorised dealer means you get the right product, valid warranty, and support when you need it. We help you choose the model that fits your load, usage and budget.</p>
-          <ul class="check-list">
-            <li>${icons.check}<span>Manufacturer warranty and genuine billing</span></li>
-            <li>${icons.check}<span>Correct model and capacity recommendation</span></li>
-            <li>${icons.check}<span>Installation and after-sales assistance</span></li>
-          </ul>
-          <a href="contact.html" class="btn btn-primary">Ask for a recommendation</a>
-        </div>
-        <div class="split-media reveal">
-          <img src="assets/img/brand-authorised.jpg" alt="Photo placeholder — add an authorised service image" loading="lazy">
-        </div>
-      </div>
-    </section>
 ` + cta;
 /* ---------------- GALLERY ---------------- */
 const galleryImages = [
@@ -389,7 +309,7 @@ const galleryItems = galleryImages.map(([src, alt]) => `
             <img src="assets/img/${src}" alt="Photo placeholder — ${alt.toLowerCase()}" loading="lazy">
           </button>`).join('');
 
-const galleryBody = pageHero('Gallery', 'A look at our products, installations and power solutions. Replace these placeholders with your own photos anytime.') + `
+const galleryBody = pageHero('Gallery', 'A look at our products, installations and power solutions across Salem.') + `
 
     <section class="section">
       <div class="container">
@@ -410,8 +330,7 @@ const galleryBody = pageHero('Gallery', 'A look at our products, installations a
       <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
       <img id="lightboxImg" src="assets/img/${galleryImages[0][0]}" alt="Gallery image">
       <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
-    </div>
-` + cta;
+    </div>`;
 
 /* ---------------- CONTACT ---------------- */
 const contactBody = pageHero('Contact Us', 'Call, WhatsApp or send a message. We’ll help you find the right power solution.') + `
@@ -505,8 +424,7 @@ const contactBody = pageHero('Contact Us', 'Call, WhatsApp or send a message. We
           </form>
         </div>
       </div>
-    </section>
-` + cta;
+    </section>`;
 const pages = [
   { file: 'about.html', navLabel: 'About', title: 'About Us | India Battery Works, Salem', description: 'Learn about India Battery Works — a trusted Salem battery and power solutions dealer since 1948.', body: aboutBody },
   { file: 'products.html', navLabel: 'Products', title: 'Products | India Battery Works, Salem', description: 'Explore inverter batteries, automotive batteries, solar products, inverters, UPS systems and chargers at India Battery Works, Salem.', body: productsBody },
