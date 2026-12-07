@@ -14,8 +14,7 @@ powershell -ExecutionPolicy Bypass -File tools\generate-placeholders.ps1
 
 | File | Suggested photo |
 |---|---|
-| `hero-exide.jpg` | Wide hero/showroom or battery display photo |
-| `power-range-card.jpg` | Featured product or showroom image for the home hero card |
+| `hero-exide.jpg` | Showroom or battery display photo for the home hero |
 | `power-range.jpg` | Inverter battery range for the home/About section |
 | `brand-authorised.jpg` | Authorised dealer or service installation photo |
 
@@ -23,7 +22,6 @@ powershell -ExecutionPolicy Bypass -File tools\generate-placeholders.ps1
 
 | File | Suggested photo |
 |---|---|
-| `products/exide-inverter-range.jpg` | Exide inverter battery range |
 | `products/luminous-inverter-battery.jpg` | Luminous inverter battery |
 | `products/amaron-inverter-battery.jpg` | Amaron inverter battery |
 | `products/exide-car-battery.jpg` | Exide car battery |

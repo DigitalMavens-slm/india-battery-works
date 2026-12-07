@@ -1,50 +1,75 @@
 # India Battery Works — Website
 
-A responsive multi-page website for **India Battery Works**, a battery and power-solutions dealer in Salem, Tamil Nadu. Built as static HTML/CSS/JS — no build step or dependencies required to publish.
+A clean, responsive multi-page website for **India Battery Works**, a battery and power-solutions dealer in Salem, Tamil Nadu. Built as static HTML/CSS/JS with no build step or dependencies required to publish.
 
-## Client details currently used
+## Design
 
-- **Business:** India Battery Works (short mark: IBW)
-- **Address:** 569, Meyyanur Main Rd, Opposite Gokulam Hospital, Meyyanur, Salem, Tamil Nadu 636004
-- **Phone:** +91 95007 21007
-- **Email:** info@apexpowerhouse.com *(placeholder — replace with real email)*
-- **Established:** 1948 / "75+ years" — founded by Mr. A. Mohamed Sheriff; one of South India's first battery dealers; exclusive Exide battery partner for Salem district; second generation: Mohammed Arshat and Mohammed Talha
-- **Service areas:** Salem, Meyyanur, Rasipuram, Edappadi, Sankari, Vazhapadi, Attur, Tharamangalam, Dharmapuri, Namakkal, Erode, All Over Tamil Nadu
+- **Direction:** clean corporate — white and off-white surfaces, generous whitespace, near-black text, Exide red used sparingly as an accent.
+- **Typeface:** DM Sans (Google Fonts) with system fallbacks.
+- **Palette:** red `#e01a22`, deep red `#b5121a`, ink `#1f1f1f`, muted `#666666`, light surface `#f7f7f7`.
+- **Layout:** restrained borders, simple cards, minimal shadows, clear typographic hierarchy.
+- **Breakpoints:** 1220px (mobile navigation), 1100px, 700px, 480px.
 
 ## Pages
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home — hero, categories, about preview, why us, brands, services, testimonials, areas |
-| `about.html` | About / story / milestones / values |
-| `products.html` | Filterable product catalogue + buying-guide FAQ |
+| `index.html` | Home — hero, trust strip, stats, product categories, about preview, why choose us, brands, service areas, CTA |
+| `about.html` | Story, values, milestones |
+| `products.html` | Filterable product catalogue |
 | `services.html` | Services and service process |
-| `brands.html` | Brands dealt with |
-| `gallery.html` | Image gallery with lightbox |
-| `contact.html` | Contact info, map, enquiry form, FAQ |
+| `brands.html` | Brands dealt with and why authorised matters |
+| `gallery.html` | Photo gallery with lightbox |
+| `contact.html` | Contact details, map and WhatsApp enquiry form |
+
+## Client details currently used
+
+- **Business:** India Battery Works (short mark: IBW)
+- **Address:** 569, Meyyanur Main Rd, Opposite Gokulam Hospital, Meyyanur, Salem, Tamil Nadu 636004
+- **Phone / WhatsApp:** +91 95007 21007
+- **Email:** info@apexpowerhouse.com *(placeholder — replace with real email)*
+- **Established:** 1948 — founded by Mr. A. Mohamed Sheriff; exclusive Exide battery partner for Salem district; next generation: Mohammed Arshat and Mohammed Talha
+- **Service areas:** Salem, Shevapet, Fairlands, Ammapet, Hasthampatti, Suramangalam, Kondalampatti, Seelanaickenpatti, Omalur, Attur, Mettur, Sankagiri
 
 ## Files
 
-- `assets/css/style.css` — design system (Exide Red + White: primary red `#EC1C24` sampled from the Exide logo, deep red `#A50E16`, light Exide-red highlight `#F79BA0`, white surfaces), Barlow Condensed display headings / IBM Plex Sans body / IBM Plex Mono numerals with high-contrast on-red text colours, responsive breakpoints at 1100/992/768/560px
-- `assets/js/main.js` — mobile nav, scroll reveal, counters, product filters, accordion, lightbox, form validation
-- `assets/img/` — brand logos plus representative Unsplash photos stored locally (no external image dependencies). See `assets/img/SOURCES.md` for the full source mapping and licensing note. Original SVG illustrations remain as fallbacks.
-- `tools/generate-pages.js` — regenerates the 6 inner pages from `index.html`'s shared header/footer
-- `tools/download-unsplash-images.js` — re-downloads the free Unsplash photos used across the site
-- `tools/serve.js` — tiny local preview server
+- `assets/css/style.css` — design system and responsive styles.
+- `assets/js/main.js` — mobile nav, scroll reveal, counters, product filters, lightbox, form validation and WhatsApp handoff.
+- `assets/img/` — brand logos and red photo placeholders. See `assets/img/PLACEHOLDERS.md` for every photo slot.
+- `tools/generate-pages.js` — regenerates the 6 inner pages from `index.html`'s shared header/footer.
+- `tools/generate-placeholders.ps1` — regenerates the red photo placeholders.
+- `tools/prepare-public-html.js` — builds the deploy folder `public_html/` with only referenced files.
+- `tools/verify-public-html.js` — checks that every local asset in the deploy folder resolves.
+- `tools/verify-source-images.js` — checks image references in the source pages.
+- `tools/serve.js` — tiny local preview server.
 
 ## Local preview
 
 ```powershell
 node tools/serve.js 8080
-# open http://127.0.0.1:8080
+# open http://localhost:8080
 ```
 
 ## Editing content
 
-- **Header, footer, contact details:** edit `index.html`, then run `node tools/generate-pages.js` to push those changes to all inner pages.
+- **Header, footer, contact details:** edit `index.html`, then run `node tools/generate-pages.js` to update all inner pages.
 - **Inner page content:** edit the page body strings inside `tools/generate-pages.js`, then regenerate.
-- **Colours / spacing:** change the CSS variables at the top of `assets/css/style.css`.
-- **WhatsApp / phone links:** search for `wa.me` and `tel:` and replace the placeholder numbers.
-- **Enquiry form:** currently validates and shows a success message only. To receive submissions, connect it to a backend, Formspree, or a mail service.
+- **Colours / spacing / type:** change the CSS variables and rules at the top of `assets/css/style.css`.
+- **Phone / WhatsApp links:** search for `wa.me` and `tel:` and replace the number if it changes.
+- **Photos:** replace any file listed in `assets/img/PLACEHOLDERS.md` with a photo using the same filename and `.jpg` extension. No HTML edits are needed.
 
-> Note: product listings, testimonials, service-area counts and brand-name tiles are representative content. The About story is based on client-provided history. Product, hero and gallery photos are representative images from Unsplash (free Unsplash License), stored locally; brand logos are unchanged. See `assets/img/SOURCES.md` for the full mapping.
+## Enquiry form
+
+The contact form validates the fields locally, then opens WhatsApp with the enquiry details prefilled so the message can be sent directly to the business. There is no backend and no data is stored by the website.
+
+## Publishing
+
+```powershell
+node tools/generate-pages.js
+node tools/prepare-public-html.js
+node tools/verify-public-html.js
+```
+
+Upload the contents of `public_html/` to the web host, or zip that folder and upload the archive. The GitHub repository is `DigitalMavens-slm/india-battery-works`.
+
+> Product names, brand listings and service-area content are representative. Brand logos are the property of their respective owners.
