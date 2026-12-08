@@ -151,8 +151,9 @@
     document.addEventListener('keydown', (e) => {
       if (!lightbox.classList.contains('open')) return;
       if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowLeft') show(index - 1);
-      if (e.key === 'ArrowRight') show(index + 1);
+      const rtl = document.documentElement.dir === 'rtl';
+      if (e.key === 'ArrowLeft') show(index + (rtl ? 1 : -1));
+      if (e.key === 'ArrowRight') show(index + (rtl ? -1 : 1));
     });
   }
 

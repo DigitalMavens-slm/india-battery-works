@@ -4,7 +4,8 @@ A clean, responsive multi-page website for **India Battery Works**, a battery an
 
 ## Design
 
-- **Direction:** clean corporate — white and off-white surfaces, compact spacing, near-black text, Exide red used sparingly as an accent.
+- **Direction:** full right-to-left (RTL) mirrored layout — header, hero, grids, footer and controls flow right to left. Page copy remains English.
+- **Style:** clean corporate — white and off-white surfaces, compact spacing, near-black text, Exide red used sparingly as an accent.
 - **Typeface:** DM Sans (Google Fonts) with system fallbacks.
 - **Palette:** red `#e01a22`, deep red `#b5121a`, ink `#1f1f1f`, muted `#666666`, light surface `#f7f7f7`.
 - **Layout:** restrained borders, simple cards, minimal shadows, clear typographic hierarchy.
