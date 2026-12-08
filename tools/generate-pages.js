@@ -50,20 +50,6 @@ const pageHero = (title, sub) => `
       </div>
     </section>`;
 
-const cta = `
-    <section class="cta-band">
-      <div class="container cta-inner">
-        <div class="cta-copy">
-          <p class="eyebrow">Need help choosing?</p>
-          <h2>Get the right power solution for your need.</h2>
-          <p>Tell us what you need and we’ll recommend the right product with clear pricing and support.</p>
-        </div>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-primary">Get a quote</a>
-          <a href="https://wa.me/919500721007" class="btn btn-ghost-light" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </div>
-    </section>`;
 /* ---------------- ABOUT ---------------- */
 const aboutBody = pageHero('About Us', 'A Salem power solutions business built on trust, practical advice and dependable service since 1948.') + `
 
@@ -108,7 +94,7 @@ const aboutBody = pageHero('About Us', 'A Salem power solutions business built o
         </div>
       </div>
     </section>
-` + cta;
+`;
 /* ---------------- PRODUCTS ---------------- */
 const products = [
   ['inverter', 'gallery/exide-inverter-range.jpg', 'Inverter Battery', 'Exide', 'Reliable tubular battery designed for long backup and everyday home use.', 'Popular'],
@@ -194,7 +180,7 @@ const productsBody = pageHero('Products', 'Batteries, inverters, UPS systems and
         </div>
       </div>
     </section>
-` + cta;
+`;
 /* ---------------- SERVICES ---------------- */
 const servicesBody = pageHero('Services', 'Sales, installation and support — practical help before and after you buy.') + `
 
@@ -240,7 +226,7 @@ const servicesBody = pageHero('Services', 'Sales, installation and support — p
         </div>
       </div>
     </section>
-` + cta;
+`;
 
 /* ---------------- BRANDS ---------------- */
 const brandList = [
@@ -276,7 +262,7 @@ const brandsBody = pageHero('Brands', 'We deal with trusted battery, inverter, U
         </div>
       </div>
     </section>
-` + cta;
+`;
 /* ---------------- GALLERY ---------------- */
 const galleryImages = [
   ['gallery/exide-inverter-range.jpg', 'Inverter battery range'],
