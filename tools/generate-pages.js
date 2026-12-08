@@ -51,7 +51,7 @@ const pageHero = (title, sub) => `
     </section>`;
 
 /* ---------------- ABOUT ---------------- */
-const aboutBody = pageHero('About Us', 'A Salem power solutions business built on trust, practical advice and dependable service since 1948.') + `
+const aboutBody = pageHero('About Us', 'Serving Salem since 1948 with batteries, inverters and power backup systems.') + `
 
     <section class="section">
       <div class="container split">
@@ -60,10 +60,10 @@ const aboutBody = pageHero('About Us', 'A Salem power solutions business built o
         </div>
         <div class="split-content reveal">
           <p class="eyebrow">Our story</p>
-          <h2 class="section-title">Built on trust. Focused on power.</h2>
-          <p>India Battery Works began in 1948, when Mr. A. Mohamed Sheriff opened one of South India's early battery dealerships. What started as a small shop grew into a trusted name for batteries and power backup across Salem and nearby districts.</p>
-          <p>Over the decades, we expanded from batteries into complete power solutions — inverters, UPS systems, solar products and e-bike batteries — while keeping the same values: honest advice, genuine products and dependable service.</p>
-          <p>Today, the legacy is carried forward by the next generation, Mohammed Arshat and Mohammed Talha, with a continued focus on helping customers choose the right solution for their home, vehicle or business.</p>
+          <h2 class="section-title">Three generations in the power business.</h2>
+          <p>India Battery Works was established in 1948 by Mr. A. Mohamed Sheriff, among the earliest battery dealerships in South India. From a single store, the business grew across Salem and the surrounding districts.</p>
+          <p>The range expanded with the market. Inverters, UPS systems, solar modules, e-bike battery packs and complete power backup systems now sit alongside the original automotive and inverter battery lines.</p>
+          <p>The business is now led by the third generation, Mohammed Arshat and Mohammed Talha, who continue to serve homeowners, motorists and commercial customers across the region.</p>
         </div>
       </div>
     </section>
@@ -72,24 +72,24 @@ const aboutBody = pageHero('About Us', 'A Salem power solutions business built o
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">What we stand for</p>
-          <h2 class="section-title">Simple values, consistent service.</h2>
-          <p class="section-sub">The reason customers come back is simple — we recommend what fits, sell genuine products, and support them after the sale.</p>
+          <h2 class="section-title">Principles that govern every sale.</h2>
+          <p class="section-sub">Customers return because we size systems correctly, supply only genuine stock and stay accountable after the invoice.</p>
         </div>
         <div class="grid-3">
           <div class="card reveal">
             <div class="card-icon">${icons.check}</div>
-            <h3>Honest guidance</h3>
-            <p>We recommend the right product for your load and usage, not the most expensive one.</p>
+            <h3>Impartial recommendations</h3>
+            <p>We match capacity and model to measured load and usage, not to the highest price point.</p>
           </div>
           <div class="card reveal">
             <div class="card-icon">${icons.check}</div>
-            <h3>Genuine brands</h3>
-            <p>Every product we sell is sourced through authorised channels and backed by manufacturer warranty.</p>
+            <h3>Authorised stock</h3>
+            <p>All products are sourced through authorised distribution and carry full manufacturer warranty.</p>
           </div>
           <div class="card reveal">
             <div class="card-icon">${icons.check}</div>
-            <h3>Long-term support</h3>
-            <p>From installation to service and warranty help, we stay available when customers need us.</p>
+            <h3>Accountable service</h3>
+            <p>Installation, warranty processing and after-sales support remain with our team, not a third party.</p>
           </div>
         </div>
       </div>
@@ -97,24 +97,24 @@ const aboutBody = pageHero('About Us', 'A Salem power solutions business built o
 `;
 /* ---------------- PRODUCTS ---------------- */
 const products = [
-  ['inverter', 'gallery/exide-inverter-range.jpg', 'Inverter Battery', 'Exide', 'Reliable tubular battery designed for long backup and everyday home use.', 'Popular'],
-  ['inverter', 'products/luminous-inverter-battery.jpg', 'Inverter Battery', 'Luminous', 'Tall tubular battery built for consistent performance during power cuts.', ''],
-  ['inverter', 'products/amaron-inverter-battery.jpg', 'Inverter Battery', 'Amaron', 'Low-maintenance inverter battery with dependable backup.', ''],
-  ['automotive', 'products/exide-car-battery.jpg', 'Car Battery', 'Exide', 'High cranking power and long life for cars and SUVs.', 'Bestseller'],
-  ['automotive', 'products/amaron-car-battery.jpg', 'Car Battery', 'Amaron', 'Durable automotive battery designed for reliable starts.', ''],
-  ['automotive', 'products/powerzone-commercial-battery.jpg', 'Commercial Vehicle Battery', 'Powerzone', 'Heavy-duty battery for commercial vehicles and demanding use.', ''],
-  ['ebike', 'products/amptek-ebike-battery.jpg', 'E-Bike Battery', 'Amptek', 'Efficient lithium battery pack for electric two-wheelers.', ''],
-  ['ebike', 'products/ipower-ebike-battery.jpg', 'E-Bike Battery', 'iPower', 'Reliable e-bike battery built for daily commuting.', ''],
-  ['solar-battery', 'products/eastman-solar-battery.jpg', 'Solar Battery', 'Eastman', 'Deep-cycle solar battery made for regular charge and discharge.', ''],
-  ['solar-battery', 'products/eastman-solar-combo.jpg', 'Solar Combo', 'Eastman', 'Matched battery and inverter combo for home solar setups.', ''],
-  ['solar-panel', 'products/waaree-solar-panel.jpg', 'Solar Panel', 'Waaree', 'High-efficiency solar panel for residential and commercial installations.', ''],
-  ['solar-panel', 'gallery/waaree-solar.jpg', 'Rooftop Solar Panel', 'Waaree', 'Durable rooftop panel designed for Indian weather conditions.', ''],
-  ['inverter-machine', 'products/microtek-home-inverter.jpg', 'Home Inverter', 'Microtek', 'Pure sine wave inverter for safe, stable home power backup.', ''],
-  ['inverter-machine', 'products/eastman-solar-inverter.jpg', 'Solar Inverter', 'Eastman', 'Solar-ready inverter for efficient energy conversion.', ''],
-  ['ups', 'products/microtek-online-ups.jpg', 'Online UPS', 'Microtek', 'Clean, uninterrupted power for offices and sensitive equipment.', ''],
-  ['ups', 'products/microtek-line-interactive-ups.jpg', 'Line Interactive UPS', 'Microtek', 'Compact UPS protection for computers and small office setups.', ''],
-  ['charger', 'products/battery-charger.jpg', 'Battery Charger', 'Generic', 'Smart charger for safe and efficient battery charging.', ''],
-  ['charger', 'gallery/battery-charger.jpg', 'Chargers & Accessories', 'Assorted', 'Chargers, cables and accessories for installation and maintenance.', '']
+  ['inverter', 'gallery/exide-inverter-range.jpg', 'Inverter Battery', 'Exide', 'Tubular battery engineered for extended backup and daily charge cycles.', 'Popular'],
+  ['inverter', 'products/luminous-inverter-battery.jpg', 'Inverter Battery', 'Luminous', 'Tall tubular construction for stable output during long outages.', ''],
+  ['inverter', 'products/amaron-inverter-battery.jpg', 'Inverter Battery', 'Amaron', 'Low-maintenance battery with predictable backup for home use.', ''],
+  ['automotive', 'products/exide-car-battery.jpg', 'Car Battery', 'Exide', 'High cranking output and extended service life for cars and SUVs.', 'Bestseller'],
+  ['automotive', 'products/amaron-car-battery.jpg', 'Car Battery', 'Amaron', 'Sealed automotive battery built for consistent cold starts.', ''],
+  ['automotive', 'products/powerzone-commercial-battery.jpg', 'Commercial Vehicle Battery', 'Powerzone', 'Heavy-duty plate design for trucks and high-vibration duty.', ''],
+  ['ebike', 'products/amptek-ebike-battery.jpg', 'E-Bike Battery', 'Amptek', 'Lithium pack for electric two-wheelers with stable range.', ''],
+  ['ebike', 'products/ipower-ebike-battery.jpg', 'E-Bike Battery', 'iPower', 'Commuter-grade e-bike pack rated for daily charging cycles.', ''],
+  ['solar-battery', 'products/eastman-solar-battery.jpg', 'Solar Battery', 'Eastman', 'Deep-cycle battery rated for daily solar charge and discharge.', ''],
+  ['solar-battery', 'products/eastman-solar-combo.jpg', 'Solar Combo', 'Eastman', 'Matched battery and inverter set for small home solar systems.', ''],
+  ['solar-panel', 'products/waaree-solar-panel.jpg', 'Solar Panel', 'Waaree', 'High-efficiency module for residential and commercial rooftops.', ''],
+  ['solar-panel', 'gallery/waaree-solar.jpg', 'Rooftop Solar Panel', 'Waaree', 'Rooftop module built for high-temperature Indian conditions.', ''],
+  ['inverter-machine', 'products/microtek-home-inverter.jpg', 'Home Inverter', 'Microtek', 'Pure sine wave output for appliances and sensitive electronics.', ''],
+  ['inverter-machine', 'products/eastman-solar-inverter.jpg', 'Solar Inverter', 'Eastman', 'Solar-ready inverter with high conversion efficiency.', ''],
+  ['ups', 'products/microtek-online-ups.jpg', 'Online UPS', 'Microtek', 'Continuous, conditioned power for servers and medical equipment.', ''],
+  ['ups', 'products/microtek-line-interactive-ups.jpg', 'Line Interactive UPS', 'Microtek', 'Compact line-interactive protection for workstations and small offices.', ''],
+  ['charger', 'products/battery-charger.jpg', 'Battery Charger', 'Generic', 'Microprocessor charger with staged charging control.', ''],
+  ['charger', 'gallery/battery-charger.jpg', 'Chargers & Accessories', 'Assorted', 'Cabling, connectors and maintenance accessories for installations.', '']
 ];
 
 const categoryLabel = {
@@ -161,14 +161,14 @@ const cardsHtml = products.map(p => {
           </article>`;
 }).join('');
 
-const productsBody = pageHero('Products', 'Batteries, inverters, UPS systems and solar products from trusted brands — with the right guidance for your need.') + `
+const productsBody = pageHero('Products', 'Inverter and automotive batteries, solar modules, inverters and UPS systems from authorised manufacturers.') + `
 
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Our range</p>
-          <h2 class="section-title">Find the right product.</h2>
-          <p class="section-sub">Browse by category or ask us for a recommendation based on your load, usage and budget.</p>
+          <h2 class="section-title">Choose by category.</h2>
+          <p class="section-sub">Filter the catalogue by category, or share your load and usage and we will specify the correct model.</p>
         </div>
 
         <div class="filter-tabs reveal" aria-label="Product filters">
@@ -182,46 +182,46 @@ const productsBody = pageHero('Products', 'Batteries, inverters, UPS systems and
     </section>
 `;
 /* ---------------- SERVICES ---------------- */
-const servicesBody = pageHero('Services', 'Sales, installation and support — practical help before and after you buy.') + `
+const servicesBody = pageHero('Services', 'Specification, installation, warranty support and maintenance for every product we sell.') + `
 
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">What we do</p>
-          <h2 class="section-title">Complete power support.</h2>
-          <p class="section-sub">We don’t just sell products. We help you choose the right one, install it properly, and keep it running.</p>
+          <h2 class="section-title">Support from specification to service.</h2>
+          <p class="section-sub">Every engagement covers assessment, supply, installation and after-sales support, handled by our own team.</p>
         </div>
 
         <div class="grid-3">
           <div class="card service-card reveal">
             <div class="service-num">01</div>
-            <h3>Battery &amp; inverter sales</h3>
-            <p>Genuine products from leading brands for home, vehicle, commercial and solar use.</p>
+            <h3>Supply of batteries and inverters</h3>
+            <p>Authorised stock for domestic, automotive, commercial and solar applications.</p>
           </div>
           <div class="card service-card reveal">
             <div class="service-num">02</div>
             <h3>Installation</h3>
-            <p>Safe installation of inverters, UPS systems, batteries and solar setups by experienced technicians.</p>
+            <p>Inverters, UPS systems, batteries and solar arrays installed to manufacturer specification.</p>
           </div>
           <div class="card service-card reveal">
             <div class="service-num">03</div>
             <h3>Site assessment</h3>
-            <p>We check your load requirement and recommend the right capacity before you buy.</p>
+            <p>On-site load measurement and capacity calculation before any purchase commitment.</p>
           </div>
           <div class="card service-card reveal">
             <div class="service-num">04</div>
             <h3>Battery replacement</h3>
-            <p>Quick replacement for vehicle and inverter batteries with proper fitment and testing.</p>
+            <p>Vehicle and inverter batteries replaced with correct fitment and post-install testing.</p>
           </div>
           <div class="card service-card reveal">
             <div class="service-num">05</div>
             <h3>Warranty support</h3>
-            <p>Help with warranty claims and manufacturer coordination when you need service.</p>
+            <p>Warranty claims filed and tracked with the manufacturer on your behalf.</p>
           </div>
           <div class="card service-card reveal">
             <div class="service-num">06</div>
             <h3>Solar consultation</h3>
-            <p>Practical guidance on solar panels, batteries and inverters for homes and businesses.</p>
+            <p>System sizing, subsidy guidance and payback estimates for rooftop solar.</p>
           </div>
         </div>
       </div>
@@ -248,14 +248,14 @@ const brandList = [
 const brandCards = brandList.map(([name, file]) => `
           <div class="brand-tile reveal"><img src="assets/img/brands/${file}" alt="${name}" loading="lazy"></div>`).join('');
 
-const brandsBody = pageHero('Brands', 'We deal with trusted battery, inverter, UPS and solar brands — genuine products with manufacturer warranty.') + `
+const brandsBody = pageHero('Brands', 'Authorised distribution for battery, inverter, UPS and solar manufacturers.') + `
 
     <section class="section">
       <div class="container">
         <div class="section-head center reveal">
           <p class="eyebrow">Authorised dealer</p>
-          <h2 class="section-title">Brands you can trust.</h2>
-          <p class="section-sub">We source products through proper channels so you get genuine quality, warranty support and the right model for your requirement.</p>
+          <h2 class="section-title">Authorised brands, genuine stock.</h2>
+          <p class="section-sub">Products are procured through official channels, so every unit carries valid warranty and technical support.</p>
         </div>
         <div class="brand-grid">
           ${brandCards}
@@ -295,14 +295,14 @@ const galleryItems = galleryImages.map(([src, alt]) => `
             <img src="assets/img/${src}" alt="Photo placeholder — ${alt.toLowerCase()}" loading="lazy">
           </button>`).join('');
 
-const galleryBody = pageHero('Gallery', 'A look at our products, installations and power solutions across Salem.') + `
+const galleryBody = pageHero('Gallery', 'Products, installations and service work completed across Salem.') + `
 
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Our work &amp; products</p>
-          <h2 class="section-title">Photos from the field.</h2>
-          <p class="section-sub">Product displays, installations and service moments. Tap any photo to view it larger.</p>
+          <h2 class="section-title">Products and installations.</h2>
+          <p class="section-sub">Showroom displays, completed installations and service work. Select any image to view it at full size.</p>
         </div>
 
         <div class="gallery-grid" id="galleryGrid">
@@ -319,15 +319,15 @@ const galleryBody = pageHero('Gallery', 'A look at our products, installations a
     </div>`;
 
 /* ---------------- CONTACT ---------------- */
-const contactBody = pageHero('Contact Us', 'Call, WhatsApp or send a message. We’ll help you find the right power solution.') + `
+const contactBody = pageHero('Contact Us', 'Call, message or visit our Meyyanur showroom. We respond to enquiries during business hours.') + `
 
     <section class="section">
       <div class="container contact-grid">
         <div class="contact-details reveal">
           <div>
             <p class="eyebrow">Get in touch</p>
-            <h2 class="section-title">We’re here to help.</h2>
-            <p class="section-sub">Visit our store, give us a call, or send your requirement. We’ll respond with the right recommendation.</p>
+            <h2 class="section-title">Talk to our team.</h2>
+            <p class="section-sub">Share your load requirement, vehicle model or site details and we will reply with a specification and price.</p>
           </div>
 
           <div class="contact-block">
@@ -357,7 +357,7 @@ const contactBody = pageHero('Contact Us', 'Call, WhatsApp or send a message. We
 
         <div class="form-card reveal">
           <h2>Send an enquiry</h2>
-          <p>Share your requirement and we’ll get back to you.</p>
+          <p>Include your load, vehicle model or site details for a faster response.</p>
 
           <div class="form-success" id="formSuccess" role="status" aria-live="polite">
             Thank you. Your WhatsApp message window has been opened with your enquiry details.
@@ -401,7 +401,7 @@ const contactBody = pageHero('Contact Us', 'Call, WhatsApp or send a message. We
 
             <div class="form-group">
               <label for="message">Message <span class="req">*</span></label>
-              <textarea id="message" name="message" rows="5" required placeholder="Tell us what you need..."></textarea>
+              <textarea id="message" name="message" rows="5" required placeholder="Describe your requirement, load or vehicle model..."></textarea>
               <div class="error-text">Please enter your message.</div>
             </div>
 
@@ -412,11 +412,11 @@ const contactBody = pageHero('Contact Us', 'Call, WhatsApp or send a message. We
       </div>
     </section>`;
 const pages = [
-  { file: 'about.html', navLabel: 'About', title: 'About Us | India Battery Works, Salem', description: 'Learn about India Battery Works — a trusted Salem battery and power solutions dealer since 1948.', body: aboutBody },
-  { file: 'products.html', navLabel: 'Products', title: 'Products | India Battery Works, Salem', description: 'Explore inverter batteries, automotive batteries, solar products, inverters, UPS systems and chargers at India Battery Works, Salem.', body: productsBody },
-  { file: 'services.html', navLabel: 'Services', title: 'Services | India Battery Works, Salem', description: 'Battery sales, inverter and UPS installation, site assessment, replacement and after-sales support in Salem.', body: servicesBody },
-  { file: 'brands.html', navLabel: 'Brands', title: 'Brands | India Battery Works, Salem', description: 'Authorised dealer for Exide, Amaron, Luminous, SF Sonic, Eastman, Okaya, Waaree and more in Salem.', body: brandsBody },
-  { file: 'gallery.html', navLabel: 'Gallery', title: 'Gallery | India Battery Works, Salem', description: 'Photos of products, installations and power solutions from India Battery Works, Salem.', body: galleryBody },
+  { file: 'about.html', navLabel: 'About', title: 'About Us | India Battery Works, Salem', description: 'India Battery Works has supplied batteries, inverters and power backup systems in Salem since 1948. The story, values and people behind the business.', body: aboutBody },
+  { file: 'products.html', navLabel: 'Products', title: 'Products | India Battery Works, Salem', description: 'Browse inverter and automotive batteries, solar modules, inverters, UPS systems and chargers from authorised brands at India Battery Works, Salem.', body: productsBody },
+  { file: 'services.html', navLabel: 'Services', title: 'Services | India Battery Works, Salem', description: 'Load assessment, supply, installation, battery replacement, warranty support and solar consultation from India Battery Works, Salem.', body: servicesBody },
+  { file: 'brands.html', navLabel: 'Brands', title: 'Brands | India Battery Works, Salem', description: 'Authorised dealer in Salem for Exide, Amaron, Luminous, SF Sonic, Eastman, Okaya, Waaree and other battery and power brands.', body: brandsBody },
+  { file: 'gallery.html', navLabel: 'Gallery', title: 'Gallery | India Battery Works, Salem', description: 'Showroom products, completed installations and service work from India Battery Works, Salem.', body: galleryBody },
   { file: 'contact.html', navLabel: 'Contact', title: 'Contact Us | India Battery Works, Salem', description: 'Contact India Battery Works in Salem for batteries, inverters, UPS systems and solar solutions. Call, WhatsApp or send an enquiry.', body: contactBody }
 ];
 
