@@ -342,7 +342,7 @@ const contactBody = pageHero('Contact Us', 'Call, message or visit our Meyyanur 
 
           <div class="contact-block">
             <h3>Email</h3>
-            <p><a href="mailto:info@apexpowerhouse.com">info@apexpowerhouse.com</a></p>
+            <p><a href="mailto:ibwslm@gmail.com">ibwslm@gmail.com</a></p>
           </div>
 
           <div class="contact-block">

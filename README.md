@@ -28,7 +28,7 @@ A clean, responsive multi-page website for **India Battery Works**, a battery an
 - **Business:** India Battery Works (short mark: IBW)
 - **Address:** 569, Meyyanur Main Rd, Opposite Gokulam Hospital, Meyyanur, Salem, Tamil Nadu 636004
 - **Phone / WhatsApp:** +91 95007 21007
-- **Email:** info@apexpowerhouse.com *(placeholder — replace with real email)*
+- **Email:** ibwslm@gmail.com
 - **Established:** 1948 — founded by Mr. A. Mohamed Sheriff; exclusive Exide battery partner for Salem district; next generation: Mohammed Arshat and Mohammed Talha
 - **Service area:** Salem and nearby areas in Tamil Nadu
 
