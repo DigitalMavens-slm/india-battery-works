@@ -56,7 +56,7 @@ const aboutBody = pageHero('About Us', 'Serving Salem since 1948 with batteries,
     <section class="section">
       <div class="container split">
         <div class="split-media reveal">
-          <img src="assets/img/power-range.jpg" alt="Photo placeholder — add a battery range image">
+          <img src="assets/img/power-range.jpg" alt="Inverter battery and power backup range">
         </div>
         <div class="split-content reveal">
           <p class="eyebrow">Our story</p>
@@ -149,7 +149,7 @@ const cardsHtml = products.map(p => {
   return `
           <article class="product-card reveal" data-category="${cat}"${anchor}>
             <div class="product-media">
-              <img src="assets/img/${img}" alt="Photo placeholder — ${name.toLowerCase()}" loading="lazy">
+              <img src="assets/img/${img}" alt="${brand} ${name}" loading="lazy">
               ${badge ? `<span class="product-badge">${badge}</span>` : ''}
             </div>
             <div class="product-body">
@@ -292,7 +292,7 @@ const galleryImages = [
 
 const galleryItems = galleryImages.map(([src, alt]) => `
           <button class="gallery-item reveal" aria-label="Open image: ${alt}">
-            <img src="assets/img/${src}" alt="Photo placeholder — ${alt.toLowerCase()}" loading="lazy">
+            <img src="assets/img/${src}" alt="${alt}" loading="lazy">
           </button>`).join('');
 
 const galleryBody = pageHero('Gallery', 'Products, installations and service work completed across Salem.') + `
